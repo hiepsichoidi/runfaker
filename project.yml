@@ -14,6 +14,7 @@ targets:
         com.apple.developer.healthkit: true
     settings:
       base:
+        GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_NSHealthUpdateUsageDescription: "Ghi du lieu buoc chan va quang duong chay bo"
         INFOPLIST_KEY_NSHealthShareUsageDescription: "Doc du lieu suc khoe"
-        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
